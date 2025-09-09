@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A. Rabiya Nahid | Digital Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1a29;
+            color: #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 1rem;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232c3f50' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zm0 30V0h-2v4h-4v2h4v4h2V6h4V4h-4zm0 30V0h-2v4h-4v2h4v4h2V6h4V4h-4zm0 30V0h-2v4h-4v2h4v4h2V6h4V4h-4zm0 30V0h-2v4h-4v2h4v4h2V6h4V4h-4zm0 30V0h-2v4h-4v2h4v4h2V6h4V4h-4zm0 30V0h-2v4h-4v2h4v4h2V6h4V4h-4z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .card-container {
+            width: 100%;
+            max-width: 28rem;
+            height: 31.25rem;
+            position: relative;
+            overflow: hidden;
+            border-radius: 0.75rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            background-color: white;
+            color: #1a202c;
+            padding: 2rem;
+        }
+
+        .card {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 1.5rem;
+            box-sizing: border-box;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.5s ease-in-out;
+        }
+
+        .card.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .card-subtitle {
+            font-size: 1.125rem;
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+
+        .card-text {
+            font-size: 0.875rem;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .about-details {
+            text-align: left;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .about-details p {
+            margin-bottom: 0.5rem;
+        }
+
+        .button-group {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        button {
+            font-weight: 600;
+            padding: 0.5rem 1.5rem;
+            border-radius: 0.5rem;
+            transition: background-color 0.3s ease;
+            cursor: pointer;
+        }
+
+        .next-btn {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        .next-btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        .prev-btn {
+            background-color: #4b5563;
+            color: white;
+        }
+
+        .prev-btn:hover {
+            background-color: #374151;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            border: 1px solid #d1d5db;
+            margin-bottom: 1rem;
+            box-sizing: border-box;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+        }
+
+        footer {
+            margin-top: 2rem;
+            text-align: center;
+            font-size: 0.875rem;
+            color: #9ca3af;
+        }
+
+        @media (min-width: 640px) {
+            .card-container {
+                height: 25rem;
+            }
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-4">
+
+    <div class="card-container">
+        <!-- Card 1: Welcome -->
+        <div id="card-1" class="card active">
+            <h3 class="card-title">Welcome to "innovative web solution"</h3>
+            <p class="card-subtitle">Hello, I'm A. Rabiya Nahid</p>
+            <p class="card-text">2nd Year BCB Student at MMES. Women's Arts and Science College</p>
+            <button class="next-btn">Next</button>
+        </div>
+
+        <!-- Card 2: About Me -->
+        <div id="card-2" class="card">
+            <h3 class="card-title">About Me</h3>
+            <p class="card-text">Main ek student hoon jo HTML, CSS, aur JavaScript seekh rahi hoon. Mujhe simple aur creative websites banana pasand hai. Mera goal skilled web developer banna hai.</p>
+            <div class="about-details">
+                <p><strong>Course:</strong> BCA</p>
+                <p><strong>College:</strong> MMES. Women's Arts and Science College</p>
+                <p><strong>Skills:</strong> HTML, CSS, JavaScript</p>
+            </div>
+            <div class="button-group">
+                <button class="prev-btn">Back</button>
+                <button class="next-btn">Next</button>
+            </div>
+        </div>
+
+        <!-- Card 3: My Project -->
+        <div id="card-3" class="card">
+            <h3 class="card-title">My Project</h3>
+            <p class="card-text">"innovative web solution"</p>
+            <p class="card-text">Yeh portfolio ek digital website hai jo meri skills aur learning ko showcase karta hai.</p>
+            <div class="button-group">
+                <button class="prev-btn">Back</button>
+                <button class="next-btn">Next</button>
+            </div>
+        </div>
+
+        <!-- Card 4: Contact Me -->
+      <div id="card-4" class="card hidden">
+        <h3 class="card-title">Contact Me</h3>
+        <form id="contact-form">
+            <input type="text" id="name-input" placeholder="Your Name" required>
+            <input type="email" id="email-input" placeholder="Your Email" required>
+            <textarea id="message-input" placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit" id="send-btn" class="send-btn">Send</button>
+        </form>
+
+        <div id="success-message" class="hidden">
+            <p>✅ Message sent successfully!</p>
+        </div>
+        
+        <div class="button-group">
+            <button class="prev-btn">Back</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 A. Rabiya Nahid. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.card');
+            const nextButtons = document.querySelectorAll('.next-btn');
+            const prevButtons = document.querySelectorAll('.prev-btn');
+            let currentCardIndex = 0;
+
+            function showNextCard() {
+                if (currentCardIndex < cards.length - 1) {
+                    cards[currentCardIndex].classList.remove('active');
+                    currentCardIndex++;
+                    cards[currentCardIndex].classList.add('active');
+                }
+            }
+
+            function showPreviousCard() {
+                if (currentCardIndex > 0) {
+                    cards[currentCardIndex].classList.remove('active');
+                    currentCardIndex--;
+                    cards[currentCardIndex].classList.add('active');
+                }
+            }
+
+            nextButtons.forEach(button => {
+                button.addEventListener('click', showNextCard);
+            });
+
+            prevButtons.forEach(button => {
+                button.addEventListener('click', showPreviousCard);
+            });
+        });
+    </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
